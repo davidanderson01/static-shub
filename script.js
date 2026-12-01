@@ -23,7 +23,8 @@ const rotatingWords = [
   "Awareness",
   "Moments",
   "Mindfulness",
-  "Graphic Wizard"
+  "Graphic Wizard",
+  "No-Imposters"
 ];
 const identityWords = ["You", "Us", "We", "I", "Ours"];
 const rotationInterval = 2000;

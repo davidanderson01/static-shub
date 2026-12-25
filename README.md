@@ -17,7 +17,7 @@ Keep the relative paths between the HTML, CSS, JavaScript, and `images/` folder 
 
 ## Preview Locally
 
-Open `index.html` in a browser. Google Fonts, the community photos from Unsplash, and the published books on Google Docs require an internet connection.
+Open `index.html` in a browser. Google Fonts, the community photos from Unsplash, and the books at `books.elevate-craft.com` require an internet connection.
 
 ## Deploy to Cloudflare Pages
 

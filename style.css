@@ -332,6 +332,27 @@ a:focus-visible {
   margin-bottom: 2.5rem;
 }
 
+.books-domain-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  margin-top: 1rem;
+  color: var(--gold);
+  font-family: "Cinzel", Georgia, serif;
+  font-size: .7rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color .2s ease;
+}
+
+.books-domain-link:hover {
+  color: var(--gold-bright);
+}
+
+.books-domain-link span {
+  font-size: 1rem;
+}
+
 .book-list {
   width: min(100%, 62rem);
   margin: 0 auto;
@@ -358,6 +379,15 @@ a:focus-visible {
   height: 6rem;
   background: #f1eadf;
   object-fit: contain;
+}
+
+.book-cover-link {
+  display: block;
+}
+
+.book-copy {
+  color: inherit;
+  text-decoration: none;
 }
 
 .book-number {
@@ -398,6 +428,10 @@ a:focus-visible {
 
 .book-link:hover {
   color: var(--gold-bright);
+}
+
+.book-copy:hover h3 {
+  color: #fff;
 }
 
 .book-link span {

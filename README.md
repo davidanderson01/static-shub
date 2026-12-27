@@ -19,9 +19,24 @@ Keep the relative paths between the HTML, CSS, JavaScript, and `images/` folder 
 
 Open `index.html` in a browser. Google Fonts, the Three.js-powered simulations, Unsplash imagery, and the books at `books.elevate-craft.com` require an internet connection.
 
-## Deploy to Cloudflare Pages
+## Maintenance notes
 
-For a first deployment, create a Cloudflare Pages project and use Direct Upload. Upload the site files together, including `index.html`, `style.css`, `script.js`, and the complete `images/` folder. Do not upload only `index.html`; the page depends on those other files.
+### Homepage publishing and caching
+
+- The live homepage is published by GitHub Pages from the `main` branch and repository root. Keep the `CNAME` file in place for `www.elevate-craft.com`.
+- When changing the homepage CSS or its background image, update the cache-busting version in `index.html` and every matching background-image URL in `style.css`. Keep the version consistent so browsers fetch the new files instead of reusing stale cached copies.
+- After publishing, check the live site on desktop and mobile. Confirm the stylesheet and background image load; if one browser still shows an older version, try a hard refresh (`Ctrl+Shift+R`) or a private window.
+
+### Future site changes
+
+- Keep HTML, CSS, JavaScript, and image paths together and relative. Preserve URL encoding for spaces and special characters in file names.
+- The homepage is static and has no build step. The Mindfulness Cloudflare Pages setup below is a separate build that assembles its own `public` output; don't upload that output over the GitHub Pages source.
+- Test responsive layouts and reduced-motion behavior when changing animations or page structure.
+- Never put API keys or other secrets in browser-side HTML or JavaScript. Features that need private credentials require a server-side component.
+
+## Optional: Deploy to Cloudflare Pages
+
+For a separate Cloudflare Pages deployment, create a project and use Direct Upload. Upload the site files together, including `index.html`, `style.css`, `script.js`, and the complete `images/` folder. Do not upload only `index.html`; the page depends on those other files.
 
 This is a plain static site, so it does not need a build command. After deployment, check the generated Pages URL and confirm that the page artwork, book covers, and venture logos load. Add `elevate-craft.com` as a custom domain in the Pages project settings when the domain is ready.
 

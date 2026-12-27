@@ -1044,6 +1044,20 @@ a:focus-visible {
   text-transform: uppercase;
 }
 
+@media (min-width: 701px) {
+  .hero-content-frame {
+    width: min(78vw, 78svh, 48rem);
+  }
+
+  .hero-tagline {
+    font-size: 1.55rem;
+  }
+
+  .script-title {
+    font-size: clamp(3rem, 5.5vw, 4.75rem);
+  }
+}
+
 .site-footer {
   padding: 3.5rem 1.5rem 1.75rem;
   border-top: 1px solid rgba(215, 183, 121, .22);
@@ -1187,6 +1201,10 @@ a:focus-visible {
 
   .book-item-featured {
     grid-template-columns: 1.75rem 4rem minmax(0, 1fr);
+  }
+
+  .book-copy h3 {
+    font-size: clamp(1.25rem, 5.8vw, 1.55rem);
   }
 
   .book-cover {
@@ -1458,7 +1476,7 @@ main,
   to { opacity: 1; }
 }
 
-@media (max-width: 1050px) {
+@media (max-width: 1200px) {
   html {
     scroll-padding-top: 7.5rem;
   }
@@ -1526,6 +1544,123 @@ main,
 
   .main-nav {
     grid-row: 3;
+    gap: clamp(.55rem, 3vw, .9rem);
+  }
+
+  .main-nav a {
+    font-size: .52rem;
+  }
+}
+
+/* Consistent fixed header sizing across desktop, tablet, and mobile. */
+.site-header {
+  height: 4.75rem;
+  min-height: 4.75rem;
+  grid-template-columns: auto minmax(9.5rem, auto) minmax(0, 1fr);
+  align-items: center;
+  padding-top: .55rem;
+  padding-bottom: .55rem;
+}
+
+.wordmark {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.wordmark-mark {
+  width: 23px;
+  height: 23px;
+}
+
+.wordmark-mark img {
+  width: 23px;
+  height: 23px;
+}
+
+.header-current {
+  font-size: .68rem;
+  line-height: 1;
+  justify-self: start;
+}
+
+.header-current .rotating-word {
+  width: 19rem;
+  min-width: 19rem;
+  text-align: left;
+}
+
+.main-nav {
+  justify-self: end;
+  align-items: center;
+  line-height: 1;
+}
+
+.main-nav a {
+  font-size: .62rem;
+  line-height: 1;
+}
+
+@media (max-width: 1200px) and (min-width: 701px) {
+  .site-header {
+    height: 5rem;
+    min-height: 5rem;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: 2.25rem 1.75rem;
+    align-content: center;
+    gap: .15rem .8rem;
+    padding: .35rem 1.25rem;
+  }
+
+  .wordmark {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+  }
+
+  .header-current {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    justify-self: start;
+  }
+
+  .main-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    align-self: center;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    height: 5.5rem;
+    min-height: 5.5rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 1.75rem 1.25rem 1.75rem;
+    align-content: center;
+    gap: .08rem;
+    padding: .35rem .65rem;
+  }
+
+  .hero-content-frame {
+    width: min(100%, 100svh);
+  }
+
+  .wordmark {
+    font-size: 1.25rem;
+  }
+
+  .header-current {
+    font-size: clamp(.54rem, 1.6vw, .65rem);
+  }
+
+  .header-current .rotating-word {
+    width: auto;
+    min-width: 0;
+  }
+
+  .main-nav {
     gap: clamp(.55rem, 3vw, .9rem);
   }
 

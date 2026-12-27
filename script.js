@@ -31,6 +31,7 @@ const rotatingWordItems = [
   "Influence",
   "Leadership",
   "Entrepreneurship",
+  "Critical-Thinking",
   "Self-Development",
   "Self-Improvement",
   "Self-Growth",

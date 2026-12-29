@@ -1600,6 +1600,37 @@ main,
   line-height: 1;
 }
 
+.main-nav a.donate-link,
+.footer-donate-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: var(--obsidian);
+  font-family: "Cinzel", Georgia, serif;
+  font-size: .62rem;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+.main-nav a.donate-link {
+  padding: .55rem .75rem;
+}
+
+.footer-donate-link {
+  margin-bottom: 1.1rem;
+  padding: .7rem 1rem;
+}
+
+.main-nav a.donate-link:hover,
+.footer-donate-link:hover {
+  background: transparent;
+  color: var(--gold-bright);
+}
+
 @media (max-width: 1200px) and (min-width: 701px) {
   .site-header {
     height: 5rem;
